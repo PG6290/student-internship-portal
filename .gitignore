@@ -1,0 +1,9 @@
+node_modules/
+.env
+mariadb-server/data/
+uploads/
+*.log
+.DS_Store
+
+mariadb-server/
+mariadb.zip

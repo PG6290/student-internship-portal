@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Portal Login - InternHub</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body style="background-color: var(--sidebar-bg);">
+
+  <main class="auth-wrapper" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);">
+    <div class="auth-card" style="border-color: #334155;">
+      <div class="auth-header">
+        <div class="brand-icon" style="margin: 0 auto 16px; width: 48px; height: 48px; font-size: 1.3rem;">IH</div>
+        <h1 class="auth-title">Placement Cell Admin</h1>
+        <p class="auth-subtitle">College Training & Placement Officer Portal</p>
+      </div>
+
+      <form id="admin-login-form" method="POST" action="dashboard.html" novalidate>
+        <div class="form-group">
+          <label for="username" class="form-label">Administrator Username <span class="required">*</span></label>
+          <input type="text" id="username" name="username" class="form-control" placeholder="e.g. admin" required autocomplete="username">
+          <div class="error-message">Admin username is required.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="password" class="form-label">Admin Security Password <span class="required">*</span></label>
+          <input type="password" id="password" name="password" class="form-control" placeholder="••••••••" required autocomplete="current-password">
+          <div class="error-message">Password is required.</div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+          Authorize & Access Admin Dashboard
+        </button>
+      </form>
+
+      <div class="demo-credentials-box" style="margin-top: 24px;">
+        <div class="demo-title">
+          <span>Quick Evaluation Fill:</span>
+          <span class="badge badge-primary">Admin Demo</span>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" style="width: 100%;" onclick="fillAdminDemo()">
+          Auto-fill (admin / admin123)
+        </button>
+      </div>
+
+      <div class="text-center text-xs text-muted" style="margin-top: 20px;">
+        <a href="../index.html#auth" style="color: var(--text-muted);">&larr; Return to Student & Company Login</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
